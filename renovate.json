@@ -7,6 +7,19 @@
   "assignees": [
     "dtorannpu"
   ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Update Docker images used in Testcontainers (Kotlin)",
+      "managerFilePatterns": [
+        "/\\.kt$/"
+      ],
+      "matchStrings": [
+        "PostgreSQLContainer\\(\\s*\"(?<depName>[^\":]+):(?<currentValue>[^\"]+)\"\\s*\\)"
+      ],
+      "datasourceTemplate": "docker"
+    }
+  ],
   "packageRules": [
     {
       "matchManagers": [
