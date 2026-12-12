@@ -3,7 +3,7 @@ org-springframework-boot = "4.1.2"
 io-spring-dependency-management = "1.1.7"
 org-jetbrains-kotlin-jvm = "2.4.10"
 org-jetbrains-kotlin-plugin-spring = "2.4.10"
-org-jlleitschuh-gradle-ktlint = "14.2.0"
+org-jlleitschuh-gradle-ktlint = "15.0.1"
 co-uzzu-dotenv-gradle = "4.0.0"
 flyway = "13.13.0"
 org-openapi-generator = "7.28.0"
@@ -11,7 +11,7 @@ jooq = "3.21.10"
 org-springdoc-springdoc-openapi-starter-webmvc-ui = "3.2.1"
 org-mockito-kotlin-mockito-kotlin = "6.4.0"
 org-postgresql-postgresql = "42.7.15"
-ktlint = "1.5.0"
+ktlint = "2.0.0"
 
 [libraries]
 org-jooq-jooq = { group = "org.jooq", name = "jooq", version.ref = "jooq" }
